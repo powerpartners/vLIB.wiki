@@ -1,1 +1,1 @@
-Welcome to the vLIB wiki!
+vlibTemplate: Tutorial, quick reference, function list and documentation
