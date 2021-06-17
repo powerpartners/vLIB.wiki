@@ -11,3 +11,4 @@
 5. [Tags](5.-Tags)
     1. [TMPL_VAR](TMPL_VAR)
     2. [TMPL_LOOP](TMPL_LOOP)
+    3. [TMPL_INCLUDE](TMPL_INCLUDE)
