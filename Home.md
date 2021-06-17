@@ -14,3 +14,4 @@ Authors: _Kelvin Jones_, _Stefan Deußen_ and _Claus van Beek_
     1. [TMPL_VAR](TMPL_VAR)
     2. [TMPL_LOOP](TMPL_LOOP)
     3. [TMPL_INCLUDE](TMPL_INCLUDE)
+    4. [TMPL_PHPINCLUDE](TMPL_PHPINCLUDE)
