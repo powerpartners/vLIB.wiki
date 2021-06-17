@@ -15,3 +15,4 @@ Authors: _Kelvin Jones_, _Stefan Deußen_ and _Claus van Beek_
     2. [TMPL_LOOP](TMPL_LOOP)
     3. [TMPL_INCLUDE](TMPL_INCLUDE)
     4. [TMPL_PHPINCLUDE](TMPL_PHPINCLUDE)
+    5. [TMPL_\[ELSE\]IF](TMPL_[ELSE]IF)
