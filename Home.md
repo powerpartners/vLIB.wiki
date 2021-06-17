@@ -7,4 +7,5 @@ Authors: Kelvin Jones, Stefan Deußen and Claus van Beek
 3. [Motivation](3.-Motivation)
 4. [Introduction and tutorial](4.-Introduction-and-tutorial)
     1. [Simple example with two variables](4.1.-Simple-example-with-two-variables)
-    2. TMPL_IF
+    2. [TMPL_IF](4.2.-TMPL_IF)
+    3. [Simple LOOP](4.3.-Simple-LOOP)
