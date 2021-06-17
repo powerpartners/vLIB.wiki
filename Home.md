@@ -16,3 +16,4 @@ Authors: _Kelvin Jones_, _Stefan Deußen_ and _Claus van Beek_
     3. [TMPL_INCLUDE](TMPL_INCLUDE)
     4. [TMPL_PHPINCLUDE](TMPL_PHPINCLUDE)
     5. [TMPL_\[ELSE\]IF](TMPL_[ELSE]IF)
+    6. [TMPL_ELSE](TMPL_ELSE)
