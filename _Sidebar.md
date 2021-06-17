@@ -1,4 +1,4 @@
-[![vlib_logo](https://user-images.githubusercontent.com/43365218/122405684-eb975f00-cf88-11eb-9c00-7e2258dc7770.gif)](Main)
+[![vlib_logo](https://user-images.githubusercontent.com/43365218/122405684-eb975f00-cf88-11eb-9c00-7e2258dc7770.gif)](Home)
 
 1. [Synopsis / Getting started](1.-Synopsis)
 2. [Description](2.-Description)
