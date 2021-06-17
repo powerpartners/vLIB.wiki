@@ -12,4 +12,4 @@ Authors: Kelvin Jones, Stefan Deußen and Claus van Beek
     4. [Modular programming with TMPL_INCLUDE](4.4.-Modular-programming-with-TMPL_INCLUDE)
 5. [Tags](5.-Tags)
     1. [TMPL_VAR](TMPL_VAR)
-    2. [TMPL_LOOP](5.2.--TMPL_LOOP-name='LOOP_NAME'-)
+    2. [TMPL_LOOP](TMPL_LOOP)
