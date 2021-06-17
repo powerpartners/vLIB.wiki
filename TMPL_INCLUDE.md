@@ -1,6 +1,14 @@
 This tag includes a template directly into the current template at the point where the tag is found. The included template contents are used exactly as if its contents were physically included in the master template.
 (it acts more as a php-style require than an include)
 
+```
+<TMPL_INCLUDE FILE="index.tmpl">
+```
+or
+```
+<TMPL_INCLUDE NAME="index.tmpl">
+```
+
 The file specified can be a full path - beginning with a '/'. If it isn't a full path, the path to the enclosing file is tried first. After that each of the 'additional' paths set in OPTIONS are tried. After that the OPTION 'TEMPLATE_DIR' is tried next, if it exists. Next, the relative path from the php script is consulted. As a final attempt, vlibTemplate tries from the directory where vlibTemplate is installed.
 
 There are 2 available modes of including: `PRECOMPILED` and `INLINE`. It can be controlled by `MODE` attribute of the tag or by global `OPTIONS['INCLUDE_MODE']`.
