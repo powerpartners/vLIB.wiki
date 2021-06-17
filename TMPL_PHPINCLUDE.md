@@ -7,3 +7,6 @@ or
 ```
 <TMPL_PHPINCLUDE NAME='filename.php'>
 ```
+
+**The use of this tag is strongly discouraged as it goes against the reasons for using a template system.**
+**The only reason it is here is because I thought it would be asked for.**
