@@ -10,3 +10,4 @@ Authors: Kelvin Jones, Stefan Deußen and Claus van Beek
     2. [TMPL_IF](4.2.-TMPL_IF)
     3. [Simple LOOP](4.3.-Simple-LOOP)
     4. [Modular programming with TMPL_INCLUDE](4.4.-Modular-programming-with-TMPL_INCLUDE)
+5. [Tags](5.-Tags)
