@@ -9,5 +9,5 @@
     3. [Simple LOOP](4.3.-Simple-LOOP)
     4. [Modular programming with TMPL_INCLUDE](4.4.-Modular-programming-with-TMPL_INCLUDE)
 5. [Tags](5.-Tags)
-    1. [TMPL_VAR name='VARNAME'](TMPL_VAR)
-    2. [TMPL_LOOP name='LOOP_NAME'](5.2.--TMPL_LOOP-name='LOOP_NAME'-)
+    1. [TMPL_VAR](TMPL_VAR)
+    2. [TMPL_LOOP](5.2.--TMPL_LOOP-name='LOOP_NAME'-)
