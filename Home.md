@@ -1,6 +1,6 @@
 ![vlib_logo](https://user-images.githubusercontent.com/43365218/122405684-eb975f00-cf88-11eb-9c00-7e2258dc7770.gif)
 # vlibTemplate
-Authors: Kelvin Jones, Stefan Deußen and Claus van Beek
+Authors: _Kelvin Jones_, _Stefan Deußen_ and _Claus van Beek_
 
 1. [Synopsis / Getting started](1.-Synopsis)
 2. [Description](2.-Description)
@@ -13,3 +13,4 @@ Authors: Kelvin Jones, Stefan Deußen and Claus van Beek
 5. [Tags](5.-Tags)
     1. [TMPL_VAR](TMPL_VAR)
     2. [TMPL_LOOP](TMPL_LOOP)
+    3. [TMPL_INCLUDE](TMPL_INCLUDE)
